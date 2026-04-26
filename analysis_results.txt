@@ -1,0 +1,27 @@
+Feature Importances:
+           feature  importance
+     id_trend_norm    0.818306
+          body_len    0.121577
+         title_len    0.016202
+        word_count    0.013973
+           is_aita    0.011840
+  title_body_ratio    0.007190
+ num_special_chars    0.004453
+      num_question    0.002157
+    domain_encoded    0.001786
+  title_caps_ratio    0.000768
+       num_tickers    0.000532
+     sentiment_pos    0.000305
+         num_upper    0.000253
+sentiment_compound    0.000153
+     sentiment_neu    0.000135
+          auth_age    0.000114
+     sentiment_neg    0.000100
+       auth_gender    0.000074
+       is_wsb_hype    0.000056
+           has_url    0.000028
+       num_exclaim    0.000000
+
+High Correlations (>0.9):
+  word_count <--> ['body_len']
+  auth_gender <--> ['auth_age']

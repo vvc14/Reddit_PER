@@ -1,0 +1,43 @@
+# Data Directory
+
+This directory is intentionally kept empty in the Git repository.
+
+## Why No Data Files?
+
+The dataset used in this project contains Reddit posts and is **not authorized for redistribution**. The data files are excluded from version control to comply with:
+- Reddit's Terms of Service
+- User privacy considerations
+- Competition/data licensing restrictions
+
+## How to Add Your Data
+
+Place the following files in this directory:
+
+| File | Description |
+|------|-------------|
+| `train.csv` | Training data (~40k posts with scores) |
+| `test.csv` | Test data (~15k posts, scores hidden) |
+| `sample_submissison.csv` | Sample submission format file |
+
+### Expected CSV Format
+
+**train.csv / test.csv:**
+```csv
+id,title,body,score
+abc123,"Post title","Post body content...",1234
+...
+```
+
+**sample_submissison.csv:**
+```csv
+id,score
+abc123,0
+...
+```
+
+Once data files are in place, run:
+```bash
+python src/preprocess.py
+```
+
+This will generate the processed files needed for training.
